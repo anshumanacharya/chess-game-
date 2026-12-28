@@ -25,6 +25,22 @@ the real target.)
   from a bundled, offline book built from Lichess's opening data — when playing as Black, the board
   flips so your own pieces are always at the bottom
 
+## Quick Start
+
+Run locally for quick testing:
+
+```bash
+# Clone with submodules
+git clone --recurse-submodules https://github.com/anshumanacharya/chess-game-.git chess-game-
+
+# Build web version instantly
+./gradlew :web-engine:browserDevelopmentWebpack
+
+# Open in browser
+open web/index.html   # macOS
+start web\index.html  # Windows
+```
+
 ## Project layout
 
 - `chess-engine/` — the chess rules and clock logic, pure Kotlin, unit-tested
